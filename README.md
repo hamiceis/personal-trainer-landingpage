@@ -1,6 +1,6 @@
 # AF Treiner - Personal Trainer Landing Page
 
-![Project Preview](assets/preview.png)
+![Preview](./assets/preview.jpg)
 
 Uma landing page moderna e de alta conversão desenvolvida para personal trainers e consultoria fitness. O projeto foca em performance, design premium e experiência do usuário (UX) otimizada para conversão.
 
@@ -17,7 +17,6 @@ Este projeto foi construído utilizando as mais modernas tecnologias do ecossist
 ## 🎨 Design & Funcionalidades
 
 - **Design Premium**: Identidade visual forte com paleta de cores personalizada (`primary`, `secondary`, `dark`, `surface`).
-- **Animações Fluidas**: Uso de CSS Keyframes para animações de "shine", "pulse" e transições suaves.
 - **Responsividade Total**: Layout adaptável para Mobile, Tablet e Desktop.
 - **Conversão Focada**: Call-to-actions (CTAs) estrategicamente posicionados com integração direta para WhatsApp.
 - **Arquitetura Limpa**:
