@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8C0303;
+  --color-primary-hover: #590202;
+  --color-secondary: #590202;
+  --color-dark: #0D0000;
+  --color-dark-card: #260101;
+  --color-surface: #260101;
+  
+  /* Extending animations */
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-rainbow: rainbow 2s infinite linear;
+  
+  @keyframes rainbow {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+  }
+  
+  --animate-shine: shine 3s infinite linear;
+  @keyframes shine {
+    0% { transform: translateX(-100%); }
+    20% { transform: translateX(100%); }
+    100% { transform: translateX(100%); }
+  }
+}
+
+/* Custom Utilities / Variables */
+:root {
+  /* Rainbow Button / Fire Theme Variables */
+  --color-1: 0 100% 63%;   /* Red */
+  --color-2: 30 100% 63%;  /* Orange */
+  --color-3: 0 100% 40%;   /* Dark Red */
+  --color-4: 350 100% 63%; /* Bright Pink-Red */
+  --color-5: 15 100% 50%;  /* Red-Orange */
+}
+
+/* Base styles */
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa; /* Fallback/Light mode default */
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0D0000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #8C0303;
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #590202;
+  }
+}
